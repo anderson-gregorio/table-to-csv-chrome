@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Table to CSV",
+  "version": "1.0.0",
+  "description": "Clique em uma linha ou célula e baixe a tabela inteira como CSV.",
+  "icons": {
+    "16": "icons/16.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  },
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "action": {
+    "default_title": "Selecionar tabela e exportar CSV",
+    "default_icon": {
+      "16": "icons/16.png",
+      "48": "icons/48.png",
+      "128": "icons/128.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
